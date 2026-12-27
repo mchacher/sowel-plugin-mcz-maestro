@@ -7,7 +7,7 @@
   "icon": "Flame",
   "repo": "mchacher/sowel-plugin-mcz-maestro",
   "author": "mchacher",
-  "sowelVersion": ">=1.2.12",
+  "sowelVersion": ">=1.109.0",
   "settings": [
     {
       "key": "serial_number",

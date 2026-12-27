@@ -641,7 +641,7 @@ function mapFrameToDiscovered(serial: string, _frame: MczStatusFrame): Discovere
     manufacturer: "MCZ",
     model: "Maestro",
     data: [
-      { key: "power", type: "boolean", category: "power" },
+      { key: "power", type: "boolean", category: "on_off_state" },
       { key: "stoveState", type: "enum", category: "generic" },
       { key: "insideTemperature", type: "number", category: "temperature", unit: "°C" },
       { key: "targetTemperature", type: "number", category: "setpoint", unit: "°C" },
