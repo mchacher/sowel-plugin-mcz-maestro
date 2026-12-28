@@ -2,7 +2,7 @@
   "id": "mcz_maestro",
   "type": "integration",
   "name": "MCZ Maestro",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "MCZ pellet stoves via Maestro cloud (Socket.IO)",
   "icon": "Flame",
   "repo": "mchacher/sowel-plugin-mcz-maestro",
